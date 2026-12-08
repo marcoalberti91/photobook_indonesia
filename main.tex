@@ -2,6 +2,7 @@
 \usepackage{geometry}
 \usepackage{placeins} % Package for managing images
 \usepackage{fancyhdr} % Package for page header and footer customization
+\usepackage{pdfpages}
 
 % Set the page dimensions: 216x303 mm
 \geometry{
@@ -41,24 +42,25 @@
 % Create the first page with title, author, date
 %\maketitle
 
+\includepdf[pages=-,fitpaper]{copertina.pdf}
 \include{sections/cover}
-%\include{sections/day1}
-%\include{sections/day2}
-%\include{sections/day3}
-%\include{sections/day4}
-%\include{sections/day5}
-%\include{sections/day6}
-%\include{sections/day7}
-%\include{sections/day8}
-%\include{sections/day9}
-%\include{sections/day10}
-%\include{sections/day11}
-%\include{sections/day12}
-%\include{sections/day13}
-%\include{sections/day14}
-%\include{sections/day15}
-%\include{sections/day16}
-%\include{sections/epilogo}
-%\include{sections/appendice}
+\include{sections/day1}
+\include{sections/day2}
+\include{sections/day3}
+\include{sections/day4}
+\include{sections/day5}
+\include{sections/day6}
+\include{sections/day7}
+\include{sections/day8}
+\include{sections/day9}
+\include{sections/day10}
+\include{sections/day11}
+\include{sections/day12}
+\include{sections/day13}
+\include{sections/day14}
+\include{sections/day15}
+\include{sections/day16}
+\include{sections/epilogo}
+\include{sections/appendice}
 
 \end{document}

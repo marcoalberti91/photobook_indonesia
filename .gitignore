@@ -2,3 +2,9 @@
 *.jpg
 *.jpeg
 *.png
+*.pdf
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+.DS_Store
